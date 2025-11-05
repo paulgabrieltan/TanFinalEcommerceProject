@@ -1,0 +1,14 @@
+.footer{
+    width: 100%;
+    min-height: 56px;
+    background: var(--card);
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    display:flex; align-items:center; justify-content:center;
+}
+
+.footer-inner { display:flex; align-items:center; gap:8px; padding: 8px 12px }
+.footer .brand { color: var(--text); font-weight: 700; letter-spacing: .2px }
+.footer .sep { color: var(--border) }
+.footer .rights { color: var(--muted) }
+.footer .year { color: var(--muted) }

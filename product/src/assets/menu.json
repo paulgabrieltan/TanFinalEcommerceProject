@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Home", "routerPath": "", "description": "Home", "categoryName": "" },
+  { "id": 2, "name": "Catalog", "routerPath": "catalog", "description": "Cookie Catalog", "categoryName": "" },
+  { "id": 3, "name": "Cart", "routerPath": "cart", "description": "Shopping Cart", "categoryName": "" },
+  { "id": 4, "name": "Contact", "routerPath": "contact", "description": "Contact", "categoryName": "" }
+]
+

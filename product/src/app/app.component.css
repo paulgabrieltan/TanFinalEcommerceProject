@@ -1,0 +1,4 @@
+/* Brand bar styling to match theme */
+.brand-bar { background: var(--card); border-bottom: 1px solid var(--border) }
+.brand-inner { max-width: 1100px; margin: 0 auto; padding: 8px 16px; color: var(--muted) }
+.crumb { font-weight: 600; letter-spacing: .2px }
